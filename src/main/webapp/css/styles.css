@@ -1,0 +1,97 @@
+/* ===============================
+   General
+================================= */
+body.fondo-general {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+}
+
+.contenedor-principal {
+    margin-top: 30px;
+}
+
+.tarjeta {
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 25px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* ===============================
+   Titulos y textos
+================================= */
+.titulo-seccion {
+    font-size: 1.4rem !important; /* más discreto */
+    font-weight: bold;
+    color: #222 !important;
+}
+
+.subtitulo {
+    font-size: 1.1rem !important;
+    color: #333 !important;
+}
+
+.texto-info {
+    font-size: 0.9rem !important;
+    color: #666 !important;
+}
+
+/* ===============================
+   Tablas
+================================= */
+.tabla-estilizada th {
+    background-color: #000 !important; /* negro */
+    color: #fff !important;
+    text-align: center;
+}
+
+.tabla-estilizada td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.tabla-estilizada tbody tr:nth-child(odd) {
+    background-color: #f4f6fb !important;
+}
+
+.tabla-estilizada tbody tr:hover {
+    background-color: #dfe6fd !important;
+    transition: 0.3s;
+}
+
+/* ===============================
+   Botones personalizados
+================================= */
+.btn-salir, .btn-ver, .btn-agregar, .btn-guardar, .btn-editar, .btn-cancelar, .btn-volver {
+    border: none !important;
+    color: #fff !important;
+    background-color: #000 !important; /* todos negros */
+    border-radius: 6px !important;
+    padding: 6px 12px !important;
+    font-size: 0.9rem !important;
+}
+
+.btn-salir:hover,
+.btn-ver:hover,
+.btn-agregar:hover,
+.btn-guardar:hover,
+.btn-editar:hover,
+.btn-cancelar:hover,
+.btn-volver:hover {
+    background-color: #333 !important; /* hover gris oscuro */
+}
+
+/* ===============================
+   Inputs
+================================= */
+.campo-estilizado {
+    border-radius: 6px !important;
+    border: 1px solid #ccc !important;
+    padding: 8px !important;
+    font-size: 0.95rem !important;
+}
+.campo-estilizado:focus {
+    border-color: #000 !important;
+    box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.25) !important;
+}

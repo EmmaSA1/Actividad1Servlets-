@@ -1,0 +1,134 @@
+/* ===============================
+   General
+================================= */
+body.fondo-general {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+}
+
+.contenedor-principal {
+    margin-top: 40px;
+}
+
+.tarjeta {
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 25px;
+}
+
+.sombra-grande {
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* ===============================
+   Titulos y textos
+================================= */
+.titulo-seccion {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #4e54c8;
+}
+
+.subtitulo {
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.texto-info {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* ===============================
+   Tablas
+================================= */
+.tabla-estilizada th {
+    background: linear-gradient(90deg, #4e54c8, #8f94fb);
+    color: #fff;
+    text-align: center;
+}
+
+.tabla-estilizada td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.tabla-estilizada tbody tr:nth-child(odd) {
+    background-color: #f4f6fb;
+}
+
+.tabla-estilizada tbody tr:hover {
+    background-color: #dfe6fd;
+    transition: 0.3s;
+}
+
+/* ===============================
+   Botones personalizados
+================================= */
+.btn-salir {
+    background-color: #d9534f;
+    border: none;
+    color: #fff;
+}
+.btn-salir:hover {
+    background-color: #c9302c;
+}
+
+.btn-ver {
+    background-color: #5bc0de;
+    border: none;
+    color: #fff;
+}
+.btn-ver:hover {
+    background-color: #31b0d5;
+}
+
+.btn-agregar {
+    background-color: #5cb85c;
+    border: none;
+    color: #fff;
+}
+.btn-agregar:hover {
+    background-color: #449d44;
+}
+
+.btn-guardar {
+    background-color: #4e54c8;
+    border: none;
+    color: #fff;
+}
+.btn-guardar:hover {
+    background-color: #3b41a1;
+}
+
+.btn-editar {
+    background-color: #f0ad4e;
+    border: none;
+    color: #fff;
+}
+.btn-editar:hover {
+    background-color: #ec971f;
+}
+
+.btn-cancelar, .btn-volver {
+    background-color: #777;
+    border: none;
+    color: #fff;
+}
+.btn-cancelar:hover, .btn-volver:hover {
+    background-color: #5c5c5c;
+}
+
+/* ===============================
+   Inputs
+================================= */
+.campo-estilizado {
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+.campo-estilizado:focus {
+    border-color: #4e54c8;
+    box-shadow: 0 0 0 0.2rem rgba(78, 84, 200, 0.25);
+}
